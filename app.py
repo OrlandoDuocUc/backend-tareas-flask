@@ -4,6 +4,8 @@ from supabase import create_client, Client
 import os
 from dotenv import load_dotenv
 
+import utils.transport
+import utils.session
 # Cargar variables de entorno
 load_dotenv()
 
